@@ -1,10 +1,15 @@
 public class Calculadora {
 
-    public int sumar(int a, int b) {
+    public static int suma(int a, int b) {
         return a + b;
     }
 
+    public static int resta(int a, int b) {
+        return a - b;
+    }
+
     public static void main(String[] args) {
-        System.out.println("Suma 8 + 4 = " + sumar(8, 4));
+        System.out.println("Resultado suma: " + suma(12, 78));
+        System.out.println("Resultado resta: " + resta(17, 8));
     }
 }
