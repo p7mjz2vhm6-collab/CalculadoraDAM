@@ -13,7 +13,7 @@ public class Calculadora {
     }
 
     public static void main(String[] args) {
-        System.out.println("Bienvenido a la calculadora - Calculadora de Tu Nombre y Apellidos");
+        System.out.println("Bienvenido a la calculadora de  Andrea Sánchez Arroba");
         System.out.println("Resultado suma: " + sumar(4, 6));
         System.out.println("Resultado resta: " + restar(10, 4));
         System.out.println("Resultado multiplicación: " + multiplicar(3, 5));
