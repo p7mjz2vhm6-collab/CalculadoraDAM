@@ -1,0 +1,5 @@
+fetch: Descarga los últimos cambios del repositorio remoto sin fusionarlos todavía en mi rama local.
+pull: Descarga los cambios del repositorio remoto y los fusiona automáticamente en mi rama actual.
+push: Envía mis commits y etiquetas locales al repositorio remoto en GitHub.
+merge: Une el historial y los cambios de una rama dentro de otra rama.
+clone: Crea una copia local completa de un repositorio remoto en mi ordenador.
