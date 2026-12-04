@@ -1,9 +1,0 @@
-git clone: Descarga por primera vez una copia completa de un repositorio remoto (con sus archivos, ramas e historial de commits) a una nueva carpeta en tu ordenador y configura automáticamente el remoto origin.
-
-git fetch: Descarga los últimos cambios y commits desde el repositorio remoto a tu Git local, pero no los mezcla con tu rama de trabajo actual. Sirve para revisar qué hay nuevo en el servidor antes de integrarlo.
-
-git pull: Descarga los cambios del repositorio remoto y los fusiona automáticamente en la rama en la que estás trabajando (equivale a hacer git fetch seguido de git merge).
-
-git push: Envía tus commits locales (y, si lo indicas, etiquetas o ramas nuevas) desde tu ordenador al repositorio remoto en GitHub para actualizarlo.
-
-git merge: Une el historial y los cambios de una rama dentro de otra rama (por ejemplo, fusionar una rama de trabajo en main), creando un commit de fusión si hace falta o pidiéndote resolver conflictos si ambos lados tocaron las mismas líneas.
